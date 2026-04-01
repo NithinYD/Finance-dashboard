@@ -1,16 +1,26 @@
-# React + Vite
+# Finance Dashboard
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A React.js + Vite project to visualize and manage personal finances.  
+Includes role-based UI (Admin/Viewer), charts, search, and insights.
 
-Currently, two official plugins are available:
+## Features
+- Dashboard overview with summary cards (Balance, Income, Expenses)
+- Time-based visualization (Balance Trend chart)
+- Categorical visualization (Spending Breakdown pie chart)
+- Transaction list with search/filter
+- Role-based UI: Viewer can only see data, Admin can add transactions
+- Insights section (highest spending category, total expenses, net balance)
+- Responsive design for different screen sizes
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Technical Decisions
+- **Framework:** React.js with Vite for fast development and hot reload
+- **Styling:** Tailwind CSS for clean and responsive UI
+- **State Management:** useState hooks for managing transactions, search, and role
+- **Charts:** Recharts library for line and pie charts
+- **Data:** Static mock data with ability to add new transactions (Admin only)
+- **Role Simulation:** Simple frontend simulation (Viewer/Admin)
 
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## Setup & Run
+1. Clone the repo:
+```bash
+git clone https://github.com/NithinYD/finance-dashboard.git
