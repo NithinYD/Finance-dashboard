@@ -25,11 +25,11 @@ Includes role-based UI (Admin/Viewer), charts, search, and insights.
 1. **Clone the repository**  
 ```bash
 git clone https://github.com/NithinYD/finance-dashboard.git
-Navigate into the project folder
+2.Navigate into the project folder
 cd finance-dashboard
-Install dependencies
+3.Install dependencies
 npm install
-Start the development server
+4.Start the development server
 npm run dev
-Open your browser
+5.Open your browser
 Visit http://localhost:5173 to see the Finance Dashboard.
